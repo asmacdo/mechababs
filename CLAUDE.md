@@ -1,13 +1,12 @@
 # mechababs — contributor conventions
 
-The user-facing docs are included here so a fresh session reads them as ground truth: the words, the concepts, the CLI, recovery, and the on-disk layout.
+The user-facing docs are included here so a fresh session reads them as ground truth: the words, the concepts, recovery, and the on-disk layout.
 The README is the landing page; the quickstart is the first run.
+Read `docs/reference.md` (every command, flag and config key) before running, changing or documenting a CLI command or config key; it is not imported, to keep startup context small.
 
 @docs/glossary.md
 
 @docs/overview.md
-
-@docs/reference.md
 
 @docs/interventions.md
 
