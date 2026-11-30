@@ -1,16 +1,18 @@
 # mechababs — contributor conventions
 
-The user-facing docs are included here so a fresh session reads them as ground truth: the words, the concepts, recovery, and the on-disk layout.
+The glossary and overview are imported so a fresh session reads them as ground truth: the words and the concepts.
 The README is the landing page; the quickstart is the first run.
-Read `docs/reference.md` (every command, flag and config key) before running, changing or documenting a CLI command or config key; it is not imported, to keep startup context small.
 
 @docs/glossary.md
 
 @docs/overview.md
 
-@docs/interventions.md
+Three more docs are not imported, to keep startup small.
+Read the one that matches before acting:
 
-@docs/output_structure.md
+- `docs/reference.md`: every command, flag, refusal and config key. Read it before running a mechababs command, or preparing one for someone else to run, and before changing, testing or documenting a command or config key.
+- `docs/interventions.md`: recovery. Read it when a cell is `FAILED` or its jobs failed, before editing anything inside a derivative, and before bumping the environment or editing a campaign config. A bump or config edit reaches only cells not yet scaffolded; a scaffolded cell needs retire and re-scaffold.
+- `docs/output_structure.md`: the target on-disk layout, derivative naming, and the planned `prov/` record. Read it before changing where or under what name anything is written, or work touching publishing or provenance.
 
 The rest of this file holds the conventions a contributor (or fresh Claude session) needs that the docs don't carry.
 
@@ -91,7 +93,7 @@ A campaign pins the chosen ref with `campaign init --babs URL@REF`; the released
 
 ## Where to read in
 
-Start with the [quickstart](docs/quickstart.md), then the docs imported above.
+Start with the [quickstart](docs/quickstart.md), then the docs above.
 For a design question: `docs/spec.md`, then the use case it traces to.
 For the flags an app runs with: the campaign's own app configs are ground truth, `examples/bids-app-configs/` the generic cut, and the `OpenNeuroDerivatives/fmriprepDerivatives` opinions repo the rationale.
 For current work and open issues: the GitHub tracker.
